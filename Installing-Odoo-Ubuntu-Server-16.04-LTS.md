@@ -2,9 +2,9 @@ Instalação do Odoo Comunity
 
 # Prepara o servidor depois de uma nove instalação 
 
-___sudo apt-get update && apt-get upgrade___
+sudo apt-get update && apt-get upgrade
 
-#Corra este comando no servidor da base de dados
+# Corra este comando no servidor da base de dados
 apt-get install postgresql -y
  
 
